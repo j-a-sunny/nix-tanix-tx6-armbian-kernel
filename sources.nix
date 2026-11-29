@@ -1,21 +1,21 @@
 {
-  version = "6.18.44";
-  modDirVersion = "6.18.44-current-sunxi64";
+  version = "6.18.65";
+  modDirVersion = "6.18.65-current-sunxi64";
 
   image = {
-    url = "https://apt.armbian.com/pool/main/l/linux-6.18.44/linux-image-current-sunxi64_26.8.3_arm64__6.18.44-S1efe-D5397-P5708-C4e0c-H2153-HK01ba-Vc222-B4990-R448a.deb";
-    sha256 = "09bb8bsrsgz6p0sb7h7s9ji5mj4217pmj4ndj13ykyyifwx2bjfh";
+    url = "https://apt.armbian.com/pool/main/l/linux-6.18.65/linux-image-current-sunxi64_26.11.4_arm64__6.18.65-S4700-D7c7d-P2865-C339f-Hfaa2-HKff8b-Vc222-Bdf9b-CVEfee3-R448a.deb";
+    sha256 = "0xcnv308f6sqjkf4xiazms5p1jq700kddj6lgv2ph7pcxwz170bq";
   };
   dtb = {
-    url = "https://apt.armbian.com/pool/main/l/linux-dtb-current-sunxi64/linux-dtb-current-sunxi64_26.8.3_arm64__6.18.44-S1efe-D5397-P5708-C4e0c-H2153-HK01ba-Vc222-B4990-R448a.deb";
-    sha256 = "0x7c3p2k042wrnvzs3axqzbxgnkrj0s41g9wij9p5snlvp46b9vs";
+    url = "https://apt.armbian.com/pool/main/l/linux-dtb-current-sunxi64/linux-dtb-current-sunxi64_26.11.4_arm64__6.18.65-S4700-D7c7d-P2865-C339f-Hfaa2-HKff8b-Vc222-Bdf9b-CVEfee3-R448a.deb";
+    sha256 = "16lpafw8f10z1v6ncfkbhywpdf37s5mvasc3kr42w22rpvh4xxfb";
   };
   headers = {
-    url = "https://apt.armbian.com/pool/main/l/linux-headers-current-sunxi64/linux-headers-current-sunxi64_26.8.3_arm64__6.18.44-S1efe-D5397-P5708-C4e0c-H2153-HK01ba-Vc222-B4990-R448a.deb";
-    sha256 = "17ajgg44nw65wj76y29mld26iqva2pv2ddr6q83df9sp3xadk6vj";
+    url = "https://apt.armbian.com/pool/main/l/linux-headers-current-sunxi64/linux-headers-current-sunxi64_26.11.4_arm64__6.18.65-S4700-D7c7d-P2865-C339f-Hfaa2-HKff8b-Vc222-Bdf9b-CVEfee3-R448a.deb";
+    sha256 = "18mb0n0pcya3izhzlgnz7y9k43mjr09y0jcjibcm19aiybay49ai";
   };
   libcDev = {
-    url = "https://apt.armbian.com/pool/main/l/linux-libc-dev-current-sunxi64/linux-libc-dev-current-sunxi64_26.8.3_arm64__6.18.44-S1efe-D5397-P5708-C4e0c-H2153-HK01ba-Vc222-B4990-R448a.deb";
-    sha256 = "0h4impjgmv1skk4bh0b17crr154pgppy3cfv9a872yhhwl6kn4ci";
+    url = "https://apt.armbian.com/pool/main/l/linux-libc-dev-current-sunxi64/linux-libc-dev-current-sunxi64_26.11.4_arm64__6.18.65-S4700-D7c7d-P2865-C339f-Hfaa2-HKff8b-Vc222-Bdf9b-CVEfee3-R448a.deb";
+    sha256 = "1q8arncmpln5cf5cb2sn4ksy4z8ja6x86r0w8yxkhjxy8dcvy90z";
   };
 }
